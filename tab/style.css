@@ -1,0 +1,77 @@
+@charset "utf-8";
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    background: #e46e6e;
+}
+
+h1 {
+    padding: 45px 0;
+    color: #a15757;
+    font-size: 5em;
+    font-weight: bold;
+    text-align: center;
+}
+
+main {
+    width: 1000px;
+    margin: 0 auto;
+}
+
+/* タブ */
+ul {
+    display: flex;
+    gap: 1px;
+    margin: 0;
+    padding: 0;
+}
+
+ul li {
+    list-style-type: none;
+}
+
+ul li a {
+    font-size: 1.5em;
+    font-weight: bold;
+    color: #fff;
+    text-decoration: none;
+    display: block;
+    width: 150px;
+    padding: 15px 20px;
+    background: #c15757;
+}
+
+ul li a:hover {
+    background: #d26161;
+    color: #fff;
+}
+
+ul li a.current {
+    background: #f5f4f2;
+    color: #c15757;
+}
+
+/* コンテンツ */
+#contents {
+    margin-bottom: 150px;
+}
+
+#contents div {
+    padding: 30px 20px;
+    background: #f5f4f2;
+}
+
+#contents p {
+    margin-top: 20px;
+    line-height: 2em;
+    color: #c15175;
+}
+
+#contents strong {
+    font-size: 3em;
+    font-weight: bold;
+    color: #d6af62;
+}
